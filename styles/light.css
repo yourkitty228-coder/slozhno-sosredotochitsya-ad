@@ -8,6 +8,7 @@
   --bg-color: #fff1f7;
   --bg-image: url('../images/cover-image-light.png');
   --text-color: #353430;
+  --section-title-color: #353430;
   --accent-color: #ff8dcb;
   --title-color: #ffc2e6;
   --title-shadow-color: #ff8dcb;
@@ -20,10 +21,11 @@
 }
 
 @media (prefers-color-scheme: light) {
-  :root.theme-auto {
+  :root:not(.theme-dark):not(.theme-light) {
     --bg-color: #fff1f7;
     --bg-image: url('../images/cover-image-light.png');
     --text-color: #353430;
+    --section-title-color: #353430;
     --accent-color: #ff8dcb;
     --title-color: #ffc2e6;
     --title-shadow-color: #ff8dcb;
@@ -35,6 +37,10 @@
     --rec-display: none;
   }
 }
-.theme-light .page {
-  /* Вам также нужно будет написать ряд подобных селекторов */
+
+@media (width >= 1024px) {
+  :root.theme-light { --title-shadow-color: #ff0070; }
+}
+@media (width >= 1024px) and (prefers-color-scheme: light) {
+  :root:not(.theme-dark):not(.theme-light) { --title-shadow-color: #ff0070; }
 }
