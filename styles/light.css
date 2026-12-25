@@ -39,8 +39,13 @@
 }
 
 @media (width >= 1024px) {
-  :root.theme-light { --title-shadow-color: #ff0070; }
+  :root.theme-light {
+    --title-shadow-color: #ff0070;
+  }
 }
+
 @media (width >= 1024px) and (prefers-color-scheme: light) {
-  :root:not(.theme-dark):not(.theme-light) { --title-shadow-color: #ff0070; }
+  :root:not(.theme-dark):not(.theme-light) {
+    --title-shadow-color: #ff0070;
+  }
 }
